@@ -9,3 +9,5 @@
 [4. 游戏流程](https://github.com/lemon-sugar/lemon-sugar/wiki/%E6%B8%B8%E6%88%8F%E6%B5%81%E7%A8%8B)
 
 [5. 建筑设计](https://github.com/lemon-sugar/lemon-sugar/wiki/%E5%BB%BA%E7%AD%91%E8%AE%BE%E8%AE%A1)
+
+[6. 音频](https://github.com/lemon-sugar/lemon-sugar/wiki/%E9%9F%B3%E9%A2%91)
